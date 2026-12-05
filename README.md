@@ -5,7 +5,8 @@ This iteration explores:
 - Svelte framework 
 - CSS grids and CSS variables
 - anime.js (previous projects have used GSAP in the past for animations... I wanted to try something new this time.)
-
+- deployment via Github Actions
+- Typescript
 
 
 
