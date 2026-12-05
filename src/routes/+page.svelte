@@ -44,10 +44,10 @@
 <style>
     .landing{
         display: grid;
-        grid-template-columns: 1;
-        grid-template-rows: 1;
+        grid-template-columns: 100vh;
+        grid-template-rows: 100vw;
         flex-direction: row;
-        justify-content: center;
+        /* justify-content: center; */
         height: 100vh;
         width: 100vw;
 
