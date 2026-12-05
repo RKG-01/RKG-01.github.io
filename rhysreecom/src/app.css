@@ -1,0 +1,54 @@
+:root{
+    --primary-bg-color: rgb(43, 47, 82);
+    --primary-text-color: rgb(240, 240, 240);
+}
+
+.material-symbols-outlined {
+    font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24
+}
+
+@font-face {
+    font-family: DT_Nightingale;
+    src: url(./lib/assets/fonts/DTNightingale-Light.otf);
+}
+
+@font-face {
+    font-family: GetaiGrotesk;
+    src: url(./lib/assets/fonts/DTGetaiGroteskDisplay-Black.otf);
+}
+
+@font-face {
+    font-family: Centrion;
+    src: url(./lib/assets/fonts/Centrion-Regular.otf);
+}
+
+@font-face {
+    font-family: Gnomon;
+    src: url(./lib/assets/fonts/Gnomon-Foreground.ttf);
+}
+
+@font-face {
+    font-family: phase-M1-C;
+    src: url(./lib/assets/fonts/Phase-CGX_22-22-0.ttf);
+}
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: 'Inter Tight', sans-serif;
+    color: var(--primary-text-color);
+    background-color: var(--primary-bg-color);
+    font-size: 62.5%; /*https://stackoverflow.com/questions/6177492/most-standard-way-to-set-font-sizes-in-html-css*/
+}
+
+a{
+    color: var(--primary-text-color);
+    text-decoration: none;
+}
