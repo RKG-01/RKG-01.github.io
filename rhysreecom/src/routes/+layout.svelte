@@ -36,7 +36,7 @@
 	// lenis.on('scroll', (e) => {
 	// console.log(e);
 	// });
-export const prerender = true
+
 </script>
 
 <svelte:head>
