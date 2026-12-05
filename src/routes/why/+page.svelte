@@ -27,6 +27,7 @@
         grid-column: 1;
         grid-row: 1;
         padding-left: 1%;
+        width: 100vw;
     }
 
     .contentDiv{
@@ -35,6 +36,7 @@
         grid-column: 1;
         grid-row: 2/4;
         font-family: inter;
+        width: 100vw;
     }
 
 
